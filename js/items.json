@@ -1,0 +1,30 @@
+{
+    "items" : [
+
+        {
+            "name": "Lenovo laptop",
+            "price": "5"
+        },
+
+        {
+            "name": "ASUS laptop",
+            "price": "6"
+        },
+
+        {
+            "name": "Razor laptop",
+            "price": "3"
+        },
+
+        {
+            "name": "Macbook",
+            "price": "8"
+        },
+
+        {
+            "name": "Dell laptop",
+            "price": "7"
+        }
+    ]
+
+}
